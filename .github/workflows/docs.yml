@@ -6,7 +6,7 @@ name: Documentation
 on:
   pull_request:
   push:
-    branches: ["develop"]
+    branches: ["docs-preview"]
 
 # A new commit replaces a pull request's build, but a running deployment always finishes.
 concurrency:
